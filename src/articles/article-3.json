@@ -1,0 +1,12 @@
+ {
+    "id": "3",
+    "title": "The Future of Artificial Intelligence",
+    "subtitle": "How machine learning is shaping tomorrow",
+    "author": {
+      "name": "Alex Chen",
+      "email": "alex.chen@example.com"
+    },
+    "publishedDate": "2026-06-29T11:15:00Z",
+    "category": "Technology",
+    "tags": ["AI", "Machine Learning", "Tech Trends"]
+  }

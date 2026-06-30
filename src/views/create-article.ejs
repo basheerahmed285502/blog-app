@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create New Article</title>
+  </head>
+  <body>
+    <h1>Create New Article</h1>
+
+    <form action="/admins/articles" method="POST">
+      <div>
+        <label for="title">Title</label>
+        <input type="text" id="title" name="title" required />
+      </div>
+
+      <div>
+        <label for="subtitle">Subtitle</label>
+        <input type="text" id="subtitle" name="subtitle" />
+      </div>
+
+      <div>
+        <div>
+          <label for="authorName">Author Name</label>
+          <input
+            type="text"
+            id="authorName"
+            name="authorName"
+            placeholder="Jane Doe"
+            required
+          />
+        </div>
+        <div>
+          <label for="authorEmail">Author Email</label>
+          <input
+            type="email"
+            id="authorEmail"
+            name="authorEmail"
+            placeholder="jane.doe@example.com"
+            required
+          />
+        </div>
+      </div>
+
+      <div>
+        <label for="category">Category</label>
+        <select id="category" name="category">
+          <option value="Technology">Technology</option>
+          <option value="Design">Design</option>
+          <option value="Business">Business</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="tags">Tags (comma-separated)</label>
+        <input
+          type="text"
+          id="tags"
+          name="tags"
+          placeholder="JSON, Web Development, Data"
+        />
+      </div>
+
+      <button type="submit">Publish Article</button>
+    </form>
+  </body>
+</html>

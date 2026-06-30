@@ -1,0 +1,16 @@
+{
+  "id": "1",
+  "title": "Understanding JSON Concepts",
+  "subtitle": "A beginner's guide to data formatting",
+  "author": {
+    "name": "Jane Doe",
+    "email": "jane.doe123@example.com"
+  },
+  "publishedDate": "2026-06-30T06:35:43.242Z",
+  "category": "Technology",
+  "tags": [
+    "JSON",
+    "Web Development",
+    "Data"
+  ]
+}

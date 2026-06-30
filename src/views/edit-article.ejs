@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Article</title>
+</head>
+<body>
+
+    <h1>Edit Article</h1>
+
+    <form action="/admins/articles/<%= article.id %>" method="POST">
+        
+        <div>
+            <label for="title">Title:</label>
+            <input type="text" id="title" name="title" value="<%= article.title %>" required>
+        </div>
+
+        <div>
+            <label for="subtitle">Subtitle:</label>
+            <input type="text" id="subtitle" name="subtitle" value="<%= article.subtitle %>">
+        </div>
+
+        <div>
+            <label for="authorName">Author Name:</label>
+            <input type="text" id="authorName" name="authorName" value="<%= article.author.name %>" required>
+        </div>
+
+        <div>
+            <label for="authorEmail">Author Email:</label>
+            <input type="email" id="authorEmail" name="authorEmail" value="<%= article.author.email %>" required>
+        </div>
+
+        <div>
+            <label for="category">Category:</label>
+            <select id="category" name="category">
+                <option value="Technology" <%= article.category === 'Technology' ? 'selected' : '' %>>Technology</option>
+                <option value="Design" <%= article.category === 'Design' ? 'selected' : '' %>>Design</option>
+                <option value="Business" <%= article.category === 'Business' ? 'selected' : '' %>>Business</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="tags">Tags (comma-separated):</label>
+            <input type="text" id="tags" name="tags" value="<%= article.tags.join(', ') %>">
+        </div>
+
+        <button type="submit">Update Article</button>
+    </form>
+
+</body>
+</html>

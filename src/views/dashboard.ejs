@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard</title>
+  </head>
+  <body>
+    <h1>Admin Dashboard</h1>
+    <a href="/admins/logout">logout</a>
+     <% articles.forEach(article => { %>
+        <div>
+            <h2><a href="/admins/articles/<%= article.id %>"><%= article.title %></a></h2>
+            <p><%= article.subtitle %></p>
+            <p>Author: <%= article.author.name %></p>
+            <p>Published on: <%= new Date(article.publishedDate).toLocaleDateString() %></p>
+            <p>Category: <%= article.category %></p>
+            <p>Tags: <%= article.tags.join(", ") %></p>
+
+               <form action="/admins/articles/<%= article.id %>/delete" method="POST" onsubmit="return confirm('Are you sure you want to delete this article?');" style="display:inline;">
+           <button type="submit" style="color: red; cursor: pointer;">Delete Article</button>
+       </form>
+        </div>
+   <% }) %>
+  </body>
+</html>
