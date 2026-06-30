@@ -1,2 +1,8 @@
 node_modules/
 .env
+
+# Ignore all compiled JavaScript files next to your TS files
+*.js
+
+# Ignore any TS build cache files
+*.tsbuildinfo
